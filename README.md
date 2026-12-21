@@ -1,4 +1,3 @@
-# NEC IR decoder in VHDL
 
 This decodes the signal from an NEC-type infrared remote and gives you the address and command bytes
 
