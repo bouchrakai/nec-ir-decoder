@@ -1,0 +1,5 @@
+nec_rx_tb.ir
+nec_rx_tb.valid
+nec_rx_tb.addr[7:0]
+nec_rx_tb.cmd[7:0]
+nec_rx_tb.count
