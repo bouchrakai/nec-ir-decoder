@@ -11,7 +11,7 @@ architecture sim of nec_rx_tb is
   signal valid : std_logic;
   signal count : natural := 0;
 begin
-  clk <= not clk after 500 ns;  -- 1 MHz
+  clk <= not clk after 500 ns; 
 
   dut : entity work.nec_rx
     generic map (CLK_HZ => 1_000_000)
@@ -36,21 +36,21 @@ begin
         else wait for 562.5 us;
         end if;
       end loop;
-      ir <= '0'; wait for 562.5 us;  -- stop burst
+      ir <= '0'; wait for 562.5 us;  
       ir <= '1'; wait for 40 ms;
     end procedure;
   begin
     wait for 10 us;
     rst <= '0';
 
-    send(x"BA45FF00");  -- address 00, command 45
+    send(x"BA45FF00");
     assert count = 1 and addr = x"00" and cmd = x"45"
       report "Good frame failed" severity failure;
 
-    send(x"BA44FF00");  -- corrupted command
+    send(x"BA44FF00"); 
     assert count = 1 report "Bad command accepted" severity failure;
 
-    send(x"BA45FE00");  -- corrupted address check
+    send(x"BA45FE00");  
     assert count = 1 report "Bad address accepted" severity failure;
 
     report "All tests passed";
