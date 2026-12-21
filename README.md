@@ -13,7 +13,7 @@ After 32 bits it checks that the address and command each match their inverted c
 
 `ir` is expected to come from a demodulating receiver, so it idles high. Set `CLK_HZ` to your clock frequency (default 50 MHz, must be a multiple of 100 kHz).
 
-## Running it
+### Running it
 
 You need GHDL, plus GTKWave if you want to see the waveforms.
 
