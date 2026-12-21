@@ -1,6 +1,6 @@
 # NEC IR decoder in VHDL
 
-This decodes the signal from an NEC-type infrared remote and gives you the address and command bytes. So far I've only run it in simulation (GHDL), not on an FPGA.
+This decodes the signal from an NEC-type infrared remote and gives you the address and command bytes
 
 ## How it works
 
