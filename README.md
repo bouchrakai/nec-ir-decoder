@@ -1,7 +1,7 @@
 
 This decodes the signal from an NEC-type infrared remote and gives you the address and command bytes
 
-## How it works
+### How it works
 
 It times the gap between falling edges on `ir`, counting in 10 us steps:
 
